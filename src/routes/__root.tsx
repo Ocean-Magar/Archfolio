@@ -77,13 +77,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Aarav Shrestha — Architecture Student Portfolio" },
+      { title: "Mabin Rai — Architecture Student Portfolio" },
       {
         name: "description",
         content:
-          "Selected works, sketches and site visits by Aarav Shrestha, an architecture student focused on minimal, contextual design.",
+          "Selected works and projects by Mabin Rai, an architecture student focused on minimal, contextual residential and commercial design.",
       },
-      { property: "og:title", content: "Aarav Shrestha — Architecture Portfolio" },
+      { property: "og:title", content: "Mabin Rai — Architecture Portfolio" },
       {
         property: "og:description",
         content:
