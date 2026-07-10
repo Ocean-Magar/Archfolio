@@ -1,24 +1,42 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { SmoothScroll } from "@/components/portfolio/SmoothScroll";
+import { SiteNav } from "@/components/portfolio/SiteNav";
+import { Hero } from "@/components/portfolio/Hero";
+import { About } from "@/components/portfolio/About";
+import { Projects } from "@/components/portfolio/Projects";
+import { Album } from "@/components/portfolio/Album";
+import { Contact } from "@/components/portfolio/Contact";
+import { profile, interiors, exteriors } from "@/lib/portfolio-data";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <SmoothScroll />
+      <SiteNav name={profile.name} />
+      <main className="min-h-screen bg-background text-foreground">
+        <Hero />
+        <About />
+        <Projects />
+        <Album
+          id="interiors"
+          eyebrow="§ Album I"
+          title="Interiors"
+          caption="Renders and photographs from inside the projects — a study in light, material and the space between walls."
+          images={interiors}
+        />
+        <Album
+          id="exteriors"
+          eyebrow="§ Album II"
+          title="Exteriors"
+          caption="Facades, courtyards and hillside compositions — how the buildings meet their ground and their sky."
+          images={exteriors}
+        />
+        <Contact />
+      </main>
+    </>
   );
 }
