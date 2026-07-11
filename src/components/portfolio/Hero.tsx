@@ -16,7 +16,7 @@ export function Hero() {
             transition={{ delay: 0.2 }}
             className="text-[11px] uppercase tracking-[0.3em] text-muted-foreground mb-8"
           >
-            Portfolio · 2021 – 2025 · {profile.location}
+            PORTFOLIO · 2021 – 2026 · {profile.location.toUpperCase()}
           </motion.p>
           <h1 className="font-display leading-[0.88] text-[clamp(3.5rem,11vw,10rem)]">
             {letters.map((ch, i) => (
