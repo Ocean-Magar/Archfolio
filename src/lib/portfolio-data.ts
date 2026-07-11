@@ -6,7 +6,7 @@ export const profile = {
   phone: "+977-9803004995",
   socials: [
     { label: "Instagram", href: "https://instagram.com" },
-    { label: "Behance", href: "https://behance.net" },
+    
     { label: "LinkedIn", href: "https://linkedin.com" },
   ],
   summary:
